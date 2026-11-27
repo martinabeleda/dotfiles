@@ -29,6 +29,8 @@ export ZSH="$HOME/.oh-my-zsh"
 
 # Source env files if they exist
 [ -f ~/.env ] && source ~/.env
+# Private homelab file (not in this repo): LLAMA_BASE_URL for pi-llama.
+[ -f "$HOME/.config/homelab/llama.env" ] && source "$HOME/.config/homelab/llama.env"
 
 zstyle ':omz:update' mode auto      # update automatically without asking
 zstyle ':omz:update' frequency 13

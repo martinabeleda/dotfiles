@@ -1,16 +1,3 @@
 {
-  "providers": {
-    "omarchy": {
-      "baseUrl": "https://llama.tailad6f06.ts.net/v1",
-      "api": "openai-completions",
-      "apiKey": "none",
-      "models": [
-        {
-          "id": "qwen3.8-pi",
-          "contextWindow": 65536,
-          "reasoning": false
-        }
-      ]
-    }
-  }
+  "providers": {}
 }
