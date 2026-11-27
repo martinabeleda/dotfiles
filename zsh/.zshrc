@@ -112,3 +112,10 @@ if [[ -d "$HOME/.grok" ]]; then
     autoload -Uz compinit && compinit -C
 fi
 # <<< grok installer <<<
+
+# bun completions
+[ -s "/Users/martinabeleda/.bun/_bun" ] && source "/Users/martinabeleda/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
